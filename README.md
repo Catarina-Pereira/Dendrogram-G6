@@ -1,6 +1,6 @@
 # Dendrogram G6
 
-Dendogram G6 is a frontend prototype for the visualisation and interaction with phylogenetic trees in the PHYLOViZ Web plataform, thst uses local mock services and does not require the backend service to run.
+Dendogram G6 is a frontend prototype for the visualisation and interaction with phylogenetic trees in the PHYLOViZ Web plataform, this uses local mock services and does not require the backend service to run.
 
 ## Requirements
 
